@@ -31,19 +31,19 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        // 🔹 Referencias UI
+        //  Referencias UI
         etN = findViewById(R.id.etN);
         btnGenerar = findViewById(R.id.btnGenerar);
         tvResultado = findViewById(R.id.tvResultado);
 
-        // 🔹 Evento botón
+        // Evento botón
         btnGenerar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
 
                 String input = etN.getText().toString();
 
-                // ✅ VALIDACIONES
+                //  VALIDACIONES
                 if (input.isEmpty()) {
                     etN.setError("Campo obligatorio");
                     return;
@@ -62,7 +62,7 @@ public class MainActivity extends AppCompatActivity {
                     return;
                 }
 
-                // ✅ LÓGICA DE LA SERIE
+                //  LÓGICA DE LA SERIE
                 double valor = 1;
                 double incremento = 1.5;
                 double suma = 0;
